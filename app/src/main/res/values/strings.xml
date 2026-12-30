@@ -1,0 +1,7 @@
+<resources>
+    <string name="app_name">PR Work</string>
+    <string name="creator_signature">Créé par Crypto MG</string>
+    <string name="notification_channel_name">Service PR Work</string>
+    <string name="notification_channel_desc">Maintient la session et la bulle flottante actives en arrière-plan.</string>
+    <string name="action_stop">Arrêter</string>
+</resources>
